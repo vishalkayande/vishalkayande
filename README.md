@@ -7,6 +7,10 @@
 </div>
 
 <div align="center">
+  <img src="profile.png" alt="Vishal Kayande" width="200" height="200" />
+</div>
+
+<div align="center">
 
 [About](#about) • [Experience](#experience) • [Skills](#skills) • [Projects](#projects) • [Certifications](#certs) • [Connect](#connect)
 
